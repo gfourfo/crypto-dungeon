@@ -1,0 +1,4 @@
+# Only keep final (s5_) screenshots
+*
+!.gitignore
+!s5_*.png

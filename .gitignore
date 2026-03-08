@@ -1,0 +1,49 @@
+# System
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Android build
+app/android/
+*.apk
+*.aab
+*.jks
+*.p8
+*.p12
+*.key
+
+# Metro
+.metro-health-check*
+
+# Kotlin
+.kotlin/
+
+# Logs & automation
+logs/
+auto_mode.sh
+pretty_claude_stream.py
+watch_pretty.sh
+
+# Internal tracking
+CHECKPOINT.json
+PROGRESS.md
+LESSONS_LEARNED.md
+
+# Test & sprint reports (internal)
+test_reports/
+
+# IDE
+.idea/
+.vscode/
+*.iml

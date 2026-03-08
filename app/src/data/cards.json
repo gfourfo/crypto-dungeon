@@ -1,0 +1,562 @@
+[
+  {
+    "id": "card_1",
+    "name": "Card 1",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_2",
+    "name": "Card 2",
+    "cost": 2,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_3",
+    "name": "Card 3",
+    "cost": 0,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_4",
+    "name": "Card 4",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_5",
+    "name": "Card 5",
+    "cost": 2,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_6",
+    "name": "Card 6",
+    "cost": 0,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_7",
+    "name": "Card 7",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_8",
+    "name": "Card 8",
+    "cost": 2,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_9",
+    "name": "Card 9",
+    "cost": 0,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_10",
+    "name": "Card 10",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_11",
+    "name": "Card 11",
+    "cost": 2,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_12",
+    "name": "Card 12",
+    "cost": 0,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_13",
+    "name": "Card 13",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_14",
+    "name": "Card 14",
+    "cost": 2,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_15",
+    "name": "Card 15",
+    "cost": 0,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_16",
+    "name": "Card 16",
+    "cost": 1,
+    "type": "attack",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_17",
+    "name": "Card 17",
+    "cost": 2,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_18",
+    "name": "Card 18",
+    "cost": 0,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_19",
+    "name": "Card 19",
+    "cost": 1,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_20",
+    "name": "Card 20",
+    "cost": 2,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_21",
+    "name": "Card 21",
+    "cost": 0,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_22",
+    "name": "Card 22",
+    "cost": 1,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_23",
+    "name": "Card 23",
+    "cost": 2,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_24",
+    "name": "Card 24",
+    "cost": 0,
+    "type": "defend",
+    "rarity": "common",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_25",
+    "name": "Card 25",
+    "cost": 1,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_26",
+    "name": "Card 26",
+    "cost": 2,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_27",
+    "name": "Card 27",
+    "cost": 0,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_28",
+    "name": "Card 28",
+    "cost": 1,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_29",
+    "name": "Card 29",
+    "cost": 2,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_30",
+    "name": "Card 30",
+    "cost": 0,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_31",
+    "name": "Card 31",
+    "cost": 1,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_32",
+    "name": "Card 32",
+    "cost": 2,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_33",
+    "name": "Card 33",
+    "cost": 0,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_34",
+    "name": "Card 34",
+    "cost": 1,
+    "type": "skill",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_35",
+    "name": "Card 35",
+    "cost": 2,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_36",
+    "name": "Card 36",
+    "cost": 0,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_37",
+    "name": "Card 37",
+    "cost": 1,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_38",
+    "name": "Card 38",
+    "cost": 2,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_39",
+    "name": "Card 39",
+    "cost": 0,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  },
+  {
+    "id": "card_40",
+    "name": "Card 40",
+    "cost": 1,
+    "type": "power",
+    "rarity": "rare",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 6
+      }
+    ],
+    "description": "auto-generated baseline"
+  }
+]
